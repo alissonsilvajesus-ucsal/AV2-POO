@@ -19,17 +19,17 @@ public class AppEstoque {
                 System.out.println(i + " - " + estoque[i].getDescricao());
             }
             System.out.println("5 - Para sair do sistema");
-            System.out.print("Escolha uma opção: ");
+            System.out.print("Escolha uma opcao: ");
 
             try {
                 opcao = Integer.parseInt(sc.nextLine());
 
                 if (opcao >= 0 && opcao < estoque.length) {
-                    System.out.println("\n Operação: " + estoque[opcao].getDescricao());
+                    System.out.println("\n Operacao: " + estoque[opcao].getDescricao());
                     estoque[opcao].venda();
                     estoque[opcao].reposicaoEstoque();
 
-                    System.out.println("Situação atual do item apos operação:");
+                    System.out.println("Situacao atual do item apos operacao:");
                     estoque[opcao].mostrarEstoque();
                 } else if (opcao == 5) {
                     System.out.println("\nRELATORIO FINAL DE ESTOQUE");
@@ -38,10 +38,10 @@ public class AppEstoque {
                     }
                     System.out.println("Sistema encerrado.");
                 } else {
-                    System.out.println("Opção inválida. Escolha um número entre 0 e 5.");
+                    System.out.println("Opcao invalida. Escolha um numero entre 0 e 5.");
                 }
             } catch (NumberFormatException e) {
-                System.out.println("Digite apenas números inteiros (0 a 5).");
+                System.out.println("Digite apenas numeros inteiros (0 a 5).");
             } catch (Exception e) {
                 System.out.println("Ocorreu um erro: " + e.getMessage());
             }

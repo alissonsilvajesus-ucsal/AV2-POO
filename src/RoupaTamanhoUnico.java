@@ -9,7 +9,7 @@ public class RoupaTamanhoUnico extends Peca {
             setQuantidade(getQuantidade() - 1);
             System.out.println("Venda de 1 unidade de " + getDescricao() + " realizada com sucesso!");
         } else {
-            System.out.println("Produto sem estoque disponível.");
+            System.out.println("Produto sem estoque disponivel.");
         }
     }
 }

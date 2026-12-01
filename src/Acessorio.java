@@ -12,13 +12,13 @@ public class Acessorio extends Peca {
             if (qtdVendida <= 0) {
                 System.out.println("A quantidade vendida deve ser maior que zero.");
             } else if (qtdVendida > getQuantidade()) {
-                System.out.println("Estoque insuficiente. Disponível: " + getQuantidade());
+                System.out.println("Estoque insuficiente. Disponivel: " + getQuantidade());
             } else {
                 setQuantidade(getQuantidade() - qtdVendida);
                 System.out.println("Venda de " + qtdVendida + " " + getDescricao() + " realizada com sucesso");
             }
         } catch (NumberFormatException e) {
-            System.out.println("Digite um número inteiro valido.");
+            System.out.println("Digite um numero inteiro valido.");
         }
     }
 }

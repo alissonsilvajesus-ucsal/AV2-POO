@@ -15,7 +15,7 @@ public abstract class Peca implements Item {
 
     public void reposicaoEstoque() {
         if (this.quantidade < this.estoqueMinimo) {
-            System.out.println("Estoque baixo (" + this.estoqueMinimo + "). Realizando reposição");
+            System.out.println("Estoque baixo (" + this.estoqueMinimo + "). Realizando reposicao");
             this.quantidade = this.estoqueMaximo;
         }
     }

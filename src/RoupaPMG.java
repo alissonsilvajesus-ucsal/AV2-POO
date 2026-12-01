@@ -52,15 +52,15 @@ public class RoupaPMG implements Item {
 
     public void reposicaoEstoque() {
         if (quantidadeP < estoqueMinimo) {
-            System.out.println("Tamanho P abaixo do mínimo. Repondo estoque.");
+            System.out.println("Tamanho P abaixo do minimo. Repondo estoque.");
             quantidadeP = estoqueMaximo;
         }
         if (quantidadeM < estoqueMinimo) {
-            System.out.println("Tamanho M abaixo do mínimo. Repondo estoque.");
+            System.out.println("Tamanho M abaixo do minimo. Repondo estoque.");
             quantidadeM = estoqueMaximo;
         }
         if (quantidadeG < estoqueMinimo) {
-            System.out.println("Tamanho G abaixo do mínimo. Repondo estoque.");
+            System.out.println("Tamanho G abaixo do minimo. Repondo estoque.");
             quantidadeG = estoqueMaximo;
         }
     }
