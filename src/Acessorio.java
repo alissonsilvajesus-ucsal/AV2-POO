@@ -7,7 +7,7 @@ public class Acessorio extends Peca {
     public void venda() {
         try {
             System.out.print("Digite quantas " + getDescricao() + " serao vendidas:");
-            int qtdVendida = Integer.parseInt(AppEstoque.scanner.nextLine());
+            int qtdVendida = Integer.parseInt(AppEstoque.sc.nextLine());
 
             if (qtdVendida <= 0) {
                 System.out.println("A quantidade vendida deve ser maior que zero.");

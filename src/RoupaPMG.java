@@ -17,7 +17,7 @@ public class RoupaPMG implements Item {
 
     public void venda() {
         System.out.print("Informe o tamanho vendido (P, M ou G) para " + descricao + ": ");
-        String tamanho = AppEstoque.scanner.nextLine().trim().toUpperCase();
+        String tamanho = AppEstoque.sc.nextLine().trim().toUpperCase();
 
         switch (tamanho) {
             case "P":

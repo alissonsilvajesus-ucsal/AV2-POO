@@ -24,7 +24,6 @@ public abstract class Peca implements Item {
         System.out.println(descricao + "Estoque atual: " + quantidade + " (Minimo: " + estoqueMinimo + " Maximo: " + estoqueMaximo + ")");
     }
 
-    // getters e setters
 
     public String getDescricao() {
         return descricao;

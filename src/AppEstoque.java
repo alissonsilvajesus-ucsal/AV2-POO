@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class AppEstoque {
-    public static final Scanner scanner = new Scanner(System.in);
+    public static final Scanner sc = new Scanner(System.in);
     public static void main(String[] args) {
         Item[] estoque = new Item[5];
 
@@ -16,13 +16,13 @@ public class AppEstoque {
         while (opcao != 5) {
             System.out.println("\nCONTROLE DE ESTOQUE");
             for (int i = 0; i < estoque.length; i++) {
-                System.out.println(i + " – " + estoque[i].getDescricao());
+                System.out.println(i + " - " + estoque[i].getDescricao());
             }
-            System.out.println("5 – Para sair do sistema");
+            System.out.println("5 - Para sair do sistema");
             System.out.print("Escolha uma opção: ");
 
             try {
-                opcao = Integer.parseInt(scanner.nextLine());
+                opcao = Integer.parseInt(sc.nextLine());
 
                 if (opcao >= 0 && opcao < estoque.length) {
                     System.out.println("\n Operação: " + estoque[opcao].getDescricao());
